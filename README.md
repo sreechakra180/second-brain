@@ -5,7 +5,7 @@ Save what you learn, find it later, and ask questions about it.
 <!-- demo:start -->
 [![Watch the demo of Second Brain](https://sreechakra180.github.io/project-videos/second-brain/thumb.jpg)](https://sreechakra180.github.io/project-videos/second-brain/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/second-brain/)** (3:13, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/second-brain/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/second-brain/)** (3:13, AI voice) · [Google Drive](https://drive.google.com/file/d/1vY7bqCvFlAdb6vy__a8b7VOBeUQ6x74o/view) · **[MP4 file](https://sreechakra180.github.io/project-videos/second-brain/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Demo mode - interface tested with sample data
 <!-- demo:end -->
